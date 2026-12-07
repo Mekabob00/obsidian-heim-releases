@@ -1,0 +1,10 @@
+# Release assets are uploaded to GitHub Releases, never committed into Git history.
+*.zip
+*.7z
+*.exe
+*.dll
+*.pdb
+*.sqlite
+*.sqlite-*
+*.log
+server-address.txt
